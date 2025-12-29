@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "710157941289",
+    "project_id": "child-health-tracking-9bc15",
+    "storage_bucket": "child-health-tracking-9bc15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710157941289:android:553c371f95baad95083a38",
+        "android_client_info": {
+          "package_name": "com.example.child_health_tracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzNaYMB47uFzshEDPS_PXO0cKS8R0CImE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
