@@ -1,6 +1,6 @@
-# child_health_tracking
+# ChildHealthTracking
 
-A new Flutter project.
+Digital System for managing child health records, for healthcare providers, parents, and public health.
 
 ## Getting Started
 
